@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORTFOLIO</title>
+    <meta name="description" content="디자인 포트폴리오 - 모바일 디자인, 편집 디자인 작품" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Strong uppercase display font recommendation: Oswald & Bebas Neue -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to home">PORTFOLIO</a>
+        <ul class="nav-links">
+          <li><a href="#about">ABOUT ME</a></li>
+          <li><a href="#mobile">MOBILE DESIGN</a></li>
+          <li><a href="#editorial">EDITORIAL DESIGN</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home" class="snap-container" role="main">
+      <!-- Hero Section -->
+      <section class="section hero snap" aria-label="Home">
+        <h1 class="hero-title" aria-label="Main title">PORTFOLIO</h1>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span>SCROLL</span>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section about-section snap" aria-labelledby="about-title">
+        <h2 id="about-title" class="section-title">ABOUT ME</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p class="about-description">
+              HONG SUMIN
+            </p>
+            <p class="about-role">
+              GRAPHIC DESIGNER
+            </p>
+            
+            <!-- Skills -->
+            <div class="about-section-group">
+              <h3 class="about-group-title">SKILLS</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <div class="skill-icon">Ai</div>
+                  <span class="skill-name">ILLUSTRATOR</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-icon">Ps</div>
+                  <span class="skill-name">PHOTOSHOP</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-icon">An</div>
+                  <span class="skill-name">ANIMATE</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-icon">Id</div>
+                  <span class="skill-name">INDESIGN</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div class="about-section-group">
+              <h3 class="about-group-title">EDUCATION</h3>
+              <div class="info-list">
+                <div class="info-item">
+                  <span class="info-label">일산국제컨벤션고등학교</span>
+                  <span class="info-value">광고디자인과 졸업</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-label">숭의여자대학교</span>
+                  <span class="info-value">시각디자인과 재학</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate -->
+            <div class="about-section-group">
+              <h3 class="about-group-title">CERTIFICATE</h3>
+              <div class="info-list">
+                <div class="info-item">
+                  <span class="info-label">ITQ 1급</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-label">ITQ-I 1급</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-label">컴퓨터그래픽스운용기능사</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="images/profile.jpg" alt="프로필 사진" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Design Section -->
+      <section id="mobile" class="section work-section snap" aria-labelledby="mobile-title">
+        <h2 id="mobile-title" class="section-title">MOBILE DESIGN</h2>
+        <div class="work-images">
+          <figure class="work-figure">
+            <img src="images/photo1.jpg.jpg" alt="모바일 디자인 작품 01" />
+            <figcaption class="visually-hidden">모바일 디자인 이미지 01</figcaption>
+          </figure>
+          <figure class="work-figure">
+            <img src="images/photo2.jpg.jpg" alt="모바일 디자인 작품 02" />
+            <figcaption class="visually-hidden">모바일 디자인 이미지 02</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Editorial Design Section -->
+      <section id="editorial" class="section work-section snap" aria-labelledby="editorial-title">
+        <h2 id="editorial-title" class="section-title">EDITORIAL DESIGN</h2>
+        <div class="book-container">
+          <div class="book" id="editorial-book">
+            <div class="book-cover">
+              <img src="images/book1.jpg.jpg" alt="표지" />
+            </div>
+          </div>
+          <div class="book-indicators">
+            <span class="page-number">1</span>
+            <span class="page-total">/ 5</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+
